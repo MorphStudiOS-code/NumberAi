@@ -1,0 +1,2 @@
+# NumberAi
+test ai skript
